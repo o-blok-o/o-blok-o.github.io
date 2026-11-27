@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Муратжанов Шахрияр — AI &amp; Python-разработчик · LLM-агенты · MCP · Киберправо</title>
+  <meta
+    name="description"
+    content="Портфолио Муратжанова Шахрияра — AI и Python-разработчик: LLM API, агенты, Model Context Protocol (MCP), Hybrid RAG и киберправо."
+  />
+  <meta property="og:title" content="Муратжанов Шахрияр — Портфолио AI & Python-разработчика" />
+  <meta
+    property="og:description"
+    content="Интерактивная AI-песочница (CyberLaw PII, DocMind RAG, AgentFlow ReAct), проекты и резюме в PDF."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2942'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%2360a5fa' font-family='Segoe UI,Arial,sans-serif' font-weight='700' font-size='26'%3ESM%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">SM</span>
+        <span class="brand-text">Shakhriyar<span class="brand-dot">.ai</span></span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#sandbox" data-i18n="nav_sandbox">AI Песочница</a>
+        <a href="#projects" data-i18n="nav_projects">Проекты</a>
+        <a href="#skills" data-i18n="nav_skills">Навыки</a>
+        <a href="#experience" data-i18n="nav_experience">Опыт</a>
+        <a href="#resumes" data-i18n="nav_resumes">Резюме</a>
+        <a href="#contact" data-i18n="nav_contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="langToggle" class="pill-btn" type="button" aria-label="Switch language">EN</button>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span id="themeIcon" aria-hidden="true">☀</span>
+        </button>
+        <a href="#resumes" class="btn btn-primary btn-sm" data-i18n="nav_cta">Резюме PDF</a>
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_badge">Открыт к предложениям · Ташкент / Удалённо по миру</span>
+          </div>
+          <h1 data-i18n="hero_name">Муратжанов Шахрияр</h1>
+          <p class="hero-role" data-i18n="hero_role">
+            AI &amp; Python-разработчик · LLM-агенты · MCP · Киберправо
+          </p>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Создаю прикладные AI-продукты на Python: интегрирую Gemini, GPT и Claude API, проектирую серверы Model Context Protocol (MCP) и Hybrid RAG-системы, быстро довожу идеи до рабочего MVP с учётом безопасности данных и киберправа.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#sandbox" class="btn btn-primary" data-i18n="hero_btn_sandbox">Открыть AI-песочницу</a>
+            <a href="#resumes" class="btn btn-outline" data-i18n="hero_btn_resume">Скачать резюме (RU / EN)</a>
+            <a href="https://github.com/o-blok-o" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/shaxriyar-muratjanov-b75620450/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <div class="stat-num">4+</div>
+              <div class="stat-label" data-i18n="stat_coding">Года в программировании</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">3+</div>
+              <div class="stat-label" data-i18n="stat_ai">Года практики с AI и LLM</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">48ч</div>
+              <div class="stat-label" data-i18n="stat_hackathon">MVP на хакатоне (капитан)</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">4</div>
+              <div class="stat-label" data-i18n="stat_projects">Проекта в портфолио</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame">
+            <img
+              src="./assets/avatar.jpg"
+              alt="Портрет Муратжанова Шахрияра"
+              class="avatar-img"
+              width="360"
+              height="414"
+            />
+            <div class="avatar-tag">
+              <span class="open-badge">#OpenToWork</span>
+              <span data-i18n="hero_loc">Ташкент, Узбекистан · Удалённо</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE AI SANDBOX -->
+    <section id="sandbox" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="sandbox_eyebrow">Интерактивное доказательство навыков</span>
+          <h2 data-i18n="sandbox_title">Интерактивная AI-песочница</h2>
+          <p class="section-desc" data-i18n="sandbox_desc">
+            Здесь работают мини-демо моих трёх Python-проектов. Нажмите на вкладку или кнопку «▶ Запустить демо» в любом проекте ниже, чтобы проверить работу прямо в браузере.
+          </p>
+        </div>
+
+        <div class="sandbox-shell">
+          <div class="tabs-bar" role="tablist" aria-label="Sandbox modules">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="pii" data-i18n="tab_pii">
+              1. CyberLaw: Скрытие ПДн
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="rag" data-i18n="tab_rag">
+              2. DocMind: Поиск по документам (RAG)
+            </button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="react" data-i18n="tab_react">
+              3. AgentFlow: Агент ReAct и Evals
+            </button>
+          </div>
+
+          <!-- TAB 1: CYBERLAW PII SCANNER -->
+          <div id="tab-pii" class="tab-panel active" role="tabpanel">
+            <div class="sandbox-guide" data-i18n="guide_pii">
+              <strong>Как это работает:</strong> Перед тем как отправить текст клиента в ChatGPT/Gemini/Claude, этот фильтр находит личные данные (телефоны +998, email, номера карт с проверкой по алгоритму Луна, API-ключи) и заменяет их на безопасные теги вроде [PHONE_UZ_1] и [EMAIL_1]. Выберите готовый пример или впишите свой текст и нажмите «Проверить и замаскировать».
+            </div>
+            <div class="sandbox-grid">
+              <div class="sandbox-input-col">
+                <label for="piiInput" class="field-label" data-i18n="pii_input_label">
+                  Промпт или текст для проверки перед отправкой во внешнюю LLM:
+                </label>
+                <textarea id="piiInput" rows="7" spellcheck="false"></textarea>
+                <div class="preset-row">
+                  <span class="preset-caption" data-i18n="presets_label">Примеры:</span>
+                  <button type="button" class="chip-btn" data-preset="uz" data-i18n="preset_uz">Обращение (UZ)</button>
+                  <button type="button" class="chip-btn" data-preset="secret" data-i18n="preset_secret">API-ключ + Инъекция</button>
+                  <button type="button" class="chip-btn" data-preset="clean" data-i18n="preset_clean">Безопасный промпт</button>
+                </div>
+                <button id="runScanBtn" type="button" class="btn btn-primary" data-i18n="btn_run_scan">
+                  Проверить и замаскировать
+                </button>
+              </div>
+
+              <div class="sandbox-output-col">
+                <div class="audit-metrics">
+                  <div class="metric-box">
+                    <span class="metric-label" data-i18n="metric_status">Статус</span>
+                    <span id="auditStatus" class="status-badge status-fail">FAIL</span>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-label" data-i18n="metric_score">Оценка защиты</span>
+                    <strong id="auditScore" class="metric-value">0 / 100</strong>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-label" data-i18n="metric_findings">Находок</span>
+                    <strong id="auditCount" class="metric-value">0</strong>
+                  </div>
+                </div>
+
+                <div class="findings-block">
+                  <div class="field-label" data-i18n="detected_label">Обнаруженные данные и правила:</div>
+                  <div id="findingsList" class="findings-list"></div>
+                </div>
+
+                <div class="redacted-block">
+                  <div class="field-label" data-i18n="redacted_label">Безопасный текст (готово к отправке в LLM):</div>
+                  <pre id="redactedOutput" class="code-box"></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: DOCMIND HYBRID RAG -->
+          <div id="tab-rag" class="tab-panel" role="tabpanel" hidden>
+            <div class="sandbox-guide" data-i18n="guide_rag">
+              <strong>Как это работает:</strong> Демо гибридного поиска (DocMind RAG) по вашей базе знаний. Введите вопрос или нажмите на быструю подсказку — система найдёт самые релевантные фрагменты из документов (закон ЗРУ-547, плейбук по AI и кейс хакатона) и соберёт ответ со ссылками на источники.
+            </div>
+            <div class="rag-bar">
+              <input id="ragInput" type="text" placeholder="Задайте вопрос по базе знаний..." />
+              <button id="runRagBtn" type="button" class="btn btn-primary" data-i18n="btn_run_rag">Найти ответ</button>
+            </div>
+            <div class="preset-row">
+              <span class="preset-caption" data-i18n="rag_presets_label">Примеры вопросов:</span>
+              <button type="button" class="chip-btn" data-ragq="lru" data-i18n="rag_q1">Что требует закон РУз ЗРУ-547?</button>
+              <button type="button" class="chip-btn" data-ragq="hybrid" data-i18n="rag_q2">Зачем объединять BM25 и TF-IDF в RAG?</button>
+              <button type="button" class="chip-btn" data-ragq="hack" data-i18n="rag_q3">Как собрали Biznes maslahatchi AI за 48ч?</button>
+            </div>
+            <div class="field-label" data-i18n="rag_answer_label">Синтезированный ответ с опорой на источники:</div>
+            <div id="ragAnswer" class="code-box" style="margin-bottom: 14px;"></div>
+            <div class="field-label" data-i18n="rag_sources_label">Найденные фрагменты документов:</div>
+            <div id="ragSources" class="trace-list"></div>
+          </div>
+
+          <!-- TAB 3: AGENTFLOW REACT TRACE -->
+          <div id="tab-react" class="tab-panel" role="tabpanel" hidden>
+            <div class="sandbox-guide" data-i18n="guide_react">
+              <strong>Как это работает:</strong> Симулятор AI-агента (AgentFlow). Показывает, как агент по шагам «думает» (Thought), вызывает безопасный инструмент (Action — например AST-калькулятор без eval() или проверку URL) и получает результат (Observation).
+            </div>
+            <div class="react-controls">
+              <div class="preset-row">
+                <span class="preset-caption" data-i18n="scenario_label">Сценарий агента:</span>
+                <button type="button" class="chip-btn active" data-scenario="math" data-i18n="scen_math">AST-математика</button>
+                <button type="button" class="chip-btn" data-scenario="url" data-i18n="scen_url">Аудит URL</button>
+                <button type="button" class="chip-btn" data-scenario="injection" data-i18n="scen_inj">Блокировка инъекции</button>
+                <button type="button" class="chip-btn" data-scenario="chain" data-i18n="scen_chain">Цепочка JSON + расчёт</button>
+              </div>
+            </div>
+
+            <div class="react-goal-bar">
+              <span class="field-label" data-i18n="goal_label">Задача:</span>
+              <code id="reactGoalText"></code>
+            </div>
+
+            <div id="reactSteps" class="trace-list"></div>
+
+            <div class="eval-bar">
+              <div class="eval-summary">
+                <strong data-i18n="eval_title">Автоматический Eval-бенчмарк:</strong>
+                <span class="status-badge status-pass">8 / 8 PASS (100%)</span>
+              </div>
+              <span class="eval-meta" data-i18n="eval_meta">Проверено на математике, безопасности URL, JSON-парсинге, поиске и блокировке инъекций</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="proj_eyebrow">Избранные работы</span>
+          <h2 data-i18n="proj_title">Инженерные проекты</h2>
+          <p class="section-desc" data-i18n="proj_desc">
+            Системы на Python, охватывающие MCP, Hybrid RAG, ReAct-агентов и хакатон-MVP за 48 часов. Нажмите «▶ Запустить демо» или «Архитектура» на любой карточке.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">Все (4)</button>
+          <button type="button" class="filter-btn" data-filter="mcp" data-i18n="filter_mcp">MCP и Киберправо</button>
+          <button type="button" class="filter-btn" data-filter="rag" data-i18n="filter_rag">Hybrid RAG</button>
+          <button type="button" class="filter-btn" data-filter="agents" data-i18n="filter_agents">Агенты и Evals</button>
+          <button type="button" class="filter-btn" data-filter="hackathon" data-i18n="filter_hack">Хакатон MVP</button>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="skills_eyebrow">Технологический стек</span>
+          <h2 data-i18n="skills_title">Навыки и инструменты</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card">
+            <h3 data-i18n="skill_ai_title">AI и LLM-инженерия</h3>
+            <p data-i18n="skill_ai_desc">Интеграция API, агентные сценарии, схемы инструментов, гибридный RAG и оценка качества (Evals).</p>
+            <div class="tag-cloud">
+              <span>Gemini API</span><span>OpenAI GPT</span><span>Claude API</span>
+              <span>Model Context Protocol (MCP)</span><span>LLM Agents (ReAct)</span>
+              <span>Hybrid RAG (FTS5 + TF-IDF)</span><span>Prompt Engineering</span><span>Automated Evals</span>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <h3 data-i18n="skill_dev_title">Разработка и веб-стек</h3>
+            <p data-i18n="skill_dev_desc">4+ года практики программирования: бэкенд-сервисы, CLI-утилиты и адаптивные веб-интерфейсы.</p>
+            <div class="tag-cloud">
+              <span>Python 3</span><span>SQLite &amp; FTS5</span><span>JSON-RPC 2.0</span>
+              <span>REST APIs</span><span>JavaScript (ES6+)</span><span>HTML5</span><span>CSS3</span><span>Git / GitHub</span>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <h3 data-i18n="skill_law_title">Киберправо и безопасность ИИ</h3>
+            <p data-i18n="skill_law_desc">Соединяю разработку ИИ-систем с требованиями защиты персональных данных и ИБ.</p>
+            <div class="tag-cloud">
+              <span>UZ Law LRU-547</span><span>GDPR Minimization</span><span>OWASP LLM Top 10</span>
+              <span>PII Redaction</span><span>Luhn Validation</span><span>AST Sandboxing</span><span>Path Guardrails</span>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <h3 data-i18n="skill_tools_title">Инструменты, продукт и обучение</h3>
+            <p data-i18n="skill_tools_desc">Быстрое MVP-прототипирование, лидерство на хакатонах и преподавание программирования детям.</p>
+            <div class="tag-cloud">
+              <span>VS Code</span><span>Antigravity</span><span>Figma</span>
+              <span>Google Stitch</span><span>NotebookLM</span><span>Project-Based Teaching</span><span>Team Leadership</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="exp_eyebrow">Бэкграунд</span>
+          <h2 data-i18n="exp_title">Опыт, образование и сертификаты</h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-date" data-i18n="exp1_date">Ноябрь 2023 — н.в. · 3 года</div>
+              <h3 data-i18n="exp1_title">AI- и Python-разработчик (Проектная разработка / Фриланс)</h3>
+              <p class="timeline-sub" data-i18n="exp1_sub">Независимая практика · Удалённо и Ташкент</p>
+              <p data-i18n="exp1_desc">
+                Разработка прикладных Python-решений, веб-интерфейсов (HTML5/CSS3/JS) и AI-интеграций на базе Gemini, GPT и Claude API, агентных пайплайнов, Hybrid RAG и MCP-серверов (4 года общего стажа в кодинге).
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-date" data-i18n="exp2_date">Октябрь 2026 — н.в.</div>
+              <h3 data-i18n="exp2_title">Преподаватель IT и программирования</h3>
+              <p class="timeline-sub">Delta Academy · Ташкент</p>
+              <p data-i18n="exp2_desc">
+                Обучение детей и подростков основам программирования, составление учебных планов, проведение занятий и сопровождение ученических проектов.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-date" data-i18n="exp3_date">Хакатон 48 часов · Капитан команды</div>
+              <h3 data-i18n="exp3_title">Biznes maslahatchi AI — AI National Hackathon</h3>
+              <p class="timeline-sub" data-i18n="exp3_sub">Ташкент · Руководство командой из 4 человек</p>
+              <p data-i18n="exp3_desc">
+                Координировал 2 разработчиков, аналитика-критика и дизайнера: за 2 дня вывел AI-ассистента анализа рынка для предпринимателей до рабочего MVP.
+              </p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-date" data-i18n="edu_date">2026 — 2030 (ожидаемый год)</div>
+              <h3 data-i18n="edu_title">Cyber University (Государственный университет)</h3>
+              <p class="timeline-sub" data-i18n="edu_sub">Факультет киберправа · 1 курс · Дистанционное обучение</p>
+              <p data-i18n="edu_desc">
+                Междисциплинарная подготовка на стыке права, IT и кибербезопасности: правовое регулирование ИИ, защита ПДн и безопасность цифровых продуктов.
+              </p>
+            </article>
+          </div>
+
+          <div class="side-credentials">
+            <div class="cred-card">
+              <h3 data-i18n="certs_title">Курсы и сертификаты</h3>
+              <ul class="clean-list">
+                <li><strong>Anthropic Academy:</strong> Building with the Claude API <span class="mini-badge" data-i18n="in_progress">в процессе</span></li>
+                <li><strong>Anthropic Academy:</strong> Introduction to Model Context Protocol <span class="mini-badge" data-i18n="in_progress">в процессе</span></li>
+                <li><strong>Google Skills:</strong> Generative AI Fundamentals <span class="mini-badge" data-i18n="in_progress">в процессе</span></li>
+                <li><strong>AI National Hackathon:</strong> <span data-i18n="cert_hack">Сертификат участника (капитан команды)</span></li>
+                <li><strong>Core Web &amp; Code:</strong> <span data-i18n="cert_dev">Курсы по Python, HTML, CSS и JavaScript</span></li>
+              </ul>
+            </div>
+
+            <div class="cred-card">
+              <h3 data-i18n="langs_title">Языки</h3>
+              <div class="lang-bars">
+                <div class="lang-row">
+                  <span data-i18n="lang_ru">Русский — Родной</span>
+                  <div class="bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="lang-row">
+                  <span data-i18n="lang_en">Английский — Средний (B1)</span>
+                  <div class="bar"><span style="width: 68%"></span></div>
+                </div>
+                <div class="lang-row">
+                  <span data-i18n="lang_uz">Узбекский — Средний</span>
+                  <div class="bar"><span style="width: 65%"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUMES -->
+    <section id="resumes" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="res_eyebrow">Актуальные файлы</span>
+          <h2 data-i18n="res_title">Скачать резюме (PDF)</h2>
+          <p class="section-desc" data-i18n="res_desc">
+            Одностраничные ATS-дружелюбные резюме для IT-команд и образовательных проектов.
+          </p>
+        </div>
+
+        <div class="resume-grid">
+          <article class="resume-card">
+            <div class="resume-lang">EN · PDF</div>
+            <h3 data-i18n="res1_title">AI &amp; Python Developer (English)</h3>
+            <p data-i18n="res1_desc">Для международных и удалённых вакансий: LLM API, MCP, Киберправо, 3+ года практики с AI.</p>
+            <div class="resume-actions">
+              <a href="./assets/Muratzhanov_Shakhriyar_Resume_EN.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="btn_open_pdf">Открыть PDF</a>
+              <a href="./assets/Muratzhanov_Shakhriyar_Resume_EN.pdf" download class="btn btn-outline btn-sm" data-i18n="btn_download">Скачать</a>
+            </div>
+          </article>
+
+          <article class="resume-card">
+            <div class="resume-lang">RU · PDF</div>
+            <h3 data-i18n="res2_title">AI-разработчик (Русский)</h3>
+            <p data-i18n="res2_desc">Для компаний в Узбекистане и СНГ: Python, Gemini/GPT/Claude API, LLM-агенты, MCP и хакатон.</p>
+            <div class="resume-actions">
+              <a href="./assets/Muratzhanov_Shakhriyar_Resume_RU.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="btn_open_pdf">Открыть PDF</a>
+              <a href="./assets/Muratzhanov_Shakhriyar_Resume_RU.pdf" download class="btn btn-outline btn-sm" data-i18n="btn_download">Скачать</a>
+            </div>
+          </article>
+
+          <article class="resume-card">
+            <div class="resume-lang">RU · EdTech</div>
+            <h3 data-i18n="res3_title">Преподаватель IT для детей</h3>
+            <p data-i18n="res3_desc">Для IT-школ и академий: Python, веб-разработка, проектное обучение и опыт в Delta Academy.</p>
+            <div class="resume-actions">
+              <a href="./assets/Muratzhanov_Shakhriyar_IT_Teacher_RU.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="btn_open_pdf">Открыть PDF</a>
+              <a href="./assets/Muratzhanov_Shakhriyar_IT_Teacher_RU.pdf" download class="btn btn-outline btn-sm" data-i18n="btn_download">Скачать</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <div>
+          <span class="eyebrow" data-i18n="cnt_eyebrow">Связаться со мной</span>
+          <h2 data-i18n="cnt_title">Открыт к проектам и офферам</h2>
+          <p class="section-desc" data-i18n="cnt_desc">
+            Рассматриваю позиции Junior / Intern AI &amp; Python, проектную разработку и преподавание в Ташкенте или удалённо.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <button type="button" class="contact-card copy-btn" data-copy="muratzanovsahrier@gmail.com">
+            <span class="contact-k">Email</span>
+            <strong>muratzanovsahrier@gmail.com</strong>
+            <span class="copy-hint" data-i18n="click_copy">Нажмите, чтобы скопировать</span>
+          </button>
+
+          <button type="button" class="contact-card copy-btn" data-copy="@o_blok_o">
+            <span class="contact-k">Telegram</span>
+            <strong>@o_blok_o</strong>
+            <span class="copy-hint" data-i18n="click_copy">Нажмите, чтобы скопировать</span>
+          </button>
+
+          <a href="tel:+998913702008" class="contact-card">
+            <span class="contact-k" data-i18n="phone_label">Телефон</span>
+            <strong>+998 91 370 20 08</strong>
+            <span class="copy-hint">Tashkent (UZT)</span>
+          </a>
+
+          <a href="https://github.com/o-blok-o" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-k">GitHub</span>
+            <strong>github.com/o-blok-o</strong>
+            <span class="copy-hint" data-i18n="open_profile">Открыть профиль ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Муратжанов Шахрияр · Shakhriyar Muratzhanov</span>
+      <div class="footer-links">
+        <a href="https://github.com/o-blok-o" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/shaxriyar-muratjanov-b75620450/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://t.me/o_blok_o" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE DIALOG MODAL FOR ARCHITECTURE CASE STUDY -->
+  <dialog id="projectModal" class="modal-dialog" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div>
+          <span id="modalCategory" class="eyebrow"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" class="icon-btn" aria-label="Close modal">✕</button>
+      </div>
+      <p id="modalSummary" class="modal-summary"></p>
+      <div class="modal-section">
+        <h4 data-i18n="modal_arch">Архитектура и ключевые решения</h4>
+        <ul id="modalBullets" class="clean-list"></ul>
+      </div>
+      <div class="modal-section">
+        <h4 data-i18n="modal_cmd">Локальный запуск и код</h4>
+        <pre id="modalCode" class="code-box"></pre>
+      </div>
+      <div class="modal-section">
+        <h4 data-i18n="modal_stack">Стек технологий</h4>
+        <div id="modalTags" class="tag-cloud"></div>
+      </div>
+      <div class="modal-foot">
+        <button id="modalDemoBtn" type="button" class="btn btn-primary btn-sm" data-i18n="btn_launch_demo">▶ Запустить демо</button>
+        <a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="modal_repo">
+          GitHub ↗
+        </a>
+        <button id="closeModalBtn2" type="button" class="btn btn-ghost btn-sm" data-i18n="modal_close">Закрыть</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
